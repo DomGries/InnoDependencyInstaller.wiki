@@ -4,7 +4,8 @@ The source code is written modular and is structured as follows:
 * _bin_ folder contains the final output of the installer
 * _src_ folder contains the application files of your program
 * _scripts_ folder
-    * _products.iss_ file contains the shared code for the product scripts. You only have to change the _[CustomMessages]_ part and _[Files]_ part (inclusion of isxdl language files)
+    * _products.iss_ file contains the shared code for the product scripts
+    * _products.pas_ file contains the actual code of products.iss
     * _isxdl_ folder contains the downloader DLL for the setup (if there is something to download) and its language files (e.g. german.ini). This is the place where you can put your language files for the isxdl downloader in
     * _products_ folder contains the scripts for products which are required by the application (e.g. .NET Framework 2.0). Please refer to the [Supported products list](https://github.com/stfx/innodependencyinstaller/wiki/Supported-products-list) for details.
 
