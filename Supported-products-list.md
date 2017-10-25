@@ -16,7 +16,9 @@
     * .NET Framework 3.5 Service Pack 1 Language Pack (dotnetfx35sp1lp.iss)
     * .NET Framework 4.0 Client Profile (dotnetfx40client.iss)
     * .NET Framework 4.0 Full (dotnetfx40full.iss)
-    * .NET Framework 4.6 (dotnetfx46.iss)
+    * .NET Framework 4.5.2 (dotnetfx45.iss)
+    * .NET Framework 4.6.2 (dotnetfx46.iss)
+    * .NET Framework 4.7 (dotnetfx46.iss)
 
 * Microsoft Visual C++ Redistributable
     * Visual C++ 2005 Redistributable (vcredist2005.iss)
@@ -25,6 +27,7 @@
     * Visual C++ 2012 Redistributable (vcredist2012.iss)
     * Visual C++ 2013 Redistributable (vcredist2013.iss)
     * Visual C++ 2015 Redistributable (vcredist2015.iss)
+    * Visual C++ 2017 Redistributable (vcredist2017.iss)
 
 * Microsoft SQL Server
     * SQL Server 2005 Express + Service Pack 3 (sql2005express.iss)
@@ -44,7 +47,7 @@ _Note: The only check if it is installed is implemented_
 * Jet 4 + Service Pack 8 (jet4sp8.iss)
 
 * Security Update (KB835732) (kb835732.iss)  
-_Note: It is required by .NET Framework 2.0 Service Pack 1 on Windows 2000 Service Pack 4_
+_Note: It is only required by .NET Framework 2.0 Service Pack 1 on Windows 2000 Service Pack 4_
 
 * Microsoft Data Access Components (MDAC) 2.8 (mdac28.iss)
 
