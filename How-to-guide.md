@@ -2,7 +2,7 @@
 
 Most of the time you need to tweak the _setup.iss_ file because of different Windows version checks and the inclusion of your required dependencies.
 
-If a dependency (product) is not installed, the script checks if the product's setup exists inside the dependencies directory which is configurable in _products.iss_. By default, it is _.\MyProgramDependencies_. If it does not exist there, the script tries to download it (except for Windows service packs). This means a support for offline installing via CD or DVD is also possible.
+If a dependency (product) is not installed, the script checks if the product's setup exists inside the dependencies directory which is configurable in _products.iss_. By default, it is _.\MyProgramDependencies_. If it does not exist there, the script tries to download it (except for Windows service packs). This means a support for offline installing via CD or DVD is also possible. You can also package all dependency installers into the final setup.exe getting rid of external directories (for an example see _directxruntime.iss_).
 
 The installation routine of the dependencies is automatic, and they run in quiet or semi quiet mode. Therefore no user interaction is needed (except for Internet Explorer 6).
 
