@@ -18,7 +18,7 @@
     * .NET Framework 4.0 Full (dotnetfx40full.iss)
     * .NET Framework 4.5.2 (dotnetfx45.iss)
     * .NET Framework 4.6.2 (dotnetfx46.iss)
-    * .NET Framework 4.7 (dotnetfx46.iss)
+    * .NET Framework 4.7 (dotnetfx47.iss)
 
 * Microsoft Visual C++ Redistributable
     * Visual C++ 2005 Redistributable (vcredist2005.iss)
