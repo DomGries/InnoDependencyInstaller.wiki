@@ -1,6 +1,6 @@
 **Inno Setup Dependency Installer** currently supports following products:
 
-* .NET Framework
+* .NET
     * .NET Framework 1.1 (dotnetfx11.iss)
     * .NET Framework 1.1 Language Pack (dotnetfx11lp.iss)
     * .NET Framework 1.1 + Service Pack 1 (dotnetfx11sp1.iss)
@@ -20,6 +20,12 @@
     * .NET Framework 4.6.2 (dotnetfx46.iss)
     * .NET Framework 4.7.2 (dotnetfx47.iss)
     * .NET Framework 4.8 (dotnetfx47.iss)
+    * .NET Runtime 5.0 (dotnet50.iss)
+    * .NET Core Runtime 3.1 (netcore31.iss)
+    * ASP.NET Core Runtime 5.0 (dotnet50asp.iss)
+    * ASP.NET Core Runtime 3.1 (netcore31asp.iss)
+    * .NET Desktop Runtime 5.0 (dotnet50desktop.iss)
+    * .NET Desktop Runtime 3.1 (netcore31desktop.iss)
 
 * Microsoft Visual C++ Redistributable
     * Visual C++ 2005 Redistributable (vcredist2005.iss)
