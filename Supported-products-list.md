@@ -45,4 +45,5 @@
     * Windows Installer 3.1 (msi31.iss)
     * Windows Installer 4.5 (msi45.iss)
 
+* DirectX End-User Runtime (directxruntime.iss)
 * Windows Imaging Component (wic.iss)
