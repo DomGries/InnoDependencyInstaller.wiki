@@ -55,3 +55,15 @@
     * Fixed missing diacritics after last update
     * Fixed incorrectly installing non-supported .NET Framework language packs
     * Disabled download confirmation dialog
+* Aug, 2020
+    * Added support for .NET 5 (Microsoft)
+    * Added support for .NET Core 3.1 (Microsoft)
+    * Added support for .NET Framework 4.7.2 and 4.8 (community)
+    * Added support for Visual C++ 2019 Redistributable (community)
+    * Added Chinese localization (community)
+    * Improved code formatting, style, clarity and comments
+    * Fixed excessive setup decompression time
+    * Fixed duplicate .NET registry checks
+    * Fixed Inno Setup 6+ warnings
+    * Fixed Italian localization (community)
+    * Removed old unsupported dependencies which targetted end-of-life Windows versions
