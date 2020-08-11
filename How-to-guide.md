@@ -11,7 +11,7 @@ This setup script uses _[CostumMessages]_ so that you can easily add multi-langu
 ## Steps
 
 1. Download and install [Inno Setup](https://www.jrsoftware.org/isinfo.php)
-2. Download and extract [this repository(https://github.com/stfx/innodependencyinstaller/archive/master.zip) or clone it
+2. Download and extract [this repository](https://github.com/stfx/innodependencyinstaller/archive/master.zip) or clone it
 3. Open the extracted _setup.iss_ file
 4. Comment out product defines to disable installing them and leave only products that need to be installed 
  
