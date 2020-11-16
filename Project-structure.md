@@ -4,8 +4,7 @@ The source code is written modular and is structured as follows:
 * _bin_ folder contains the final output of the installer
 * _src_ folder contains the application files of your program
 * _scripts_ folder
-    * _products.iss_ file contains the shared code for the product scripts
-    * _products.pas_ file contains the actual code of products.iss
+    * _products.pas_ file contains the shared code for the product scripts
     * _products_ folder contains the scripts for products which are required by the application (e.g. .NET Framework 2.0). Please refer to the [Supported products list](https://github.com/stfx/innodependencyinstaller/wiki/Supported-products-list) for details.
 
 ![Product structure](https://cloud.githubusercontent.com/assets/10548881/26322036/f8af63ea-3f31-11e7-9378-5184becc970e.jpg)
