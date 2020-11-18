@@ -27,7 +27,7 @@
     * .NET Desktop Runtime 5.0 (dotnet50desktop.iss)
     * .NET Desktop Runtime 3.1 (netcore31desktop.iss)
 
-* Microsoft Visual C++ Redistributable
+* C++ Redistributable
     * Visual C++ 2005 Redistributable (vcredist2005.iss)
     * Visual C++ 2008 Redistributable (vcredist2008.iss)
     * Visual C++ 2010 Redistributable (vcredist2010.iss)
@@ -37,13 +37,9 @@
     * Visual C++ 2017 Redistributable (vcredist2017.iss)
     * Visual C++ 2015-2019 Redistributable (vcredist2019.iss)
 
-* Microsoft SQL Server
+* SQL Server
     * SQL Server 2008 Express R2 (sql2008express.iss)
     * SQL Server Compact 3.5 + Service Pack 2 (sqlcompact35sp2.iss)
 
-* Microsoft Windows Installer
-    * Windows Installer 3.1 (msi31.iss)
-    * Windows Installer 4.5 (msi45.iss)
-
+* Windows Installer 4.5 (msi45.iss)
 * DirectX End-User Runtime (directxruntime.iss)
-* Windows Imaging Component (wic.iss)
